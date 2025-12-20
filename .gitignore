@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# Repository-root bundle artifact (can contain embedded third-party credentials)
+/cli.js
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

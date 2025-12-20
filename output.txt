@@ -1,0 +1,1499 @@
+clorgetizer ./votre-contracts.txt --compile --output ./
+📄 Reading URLs from file: ./votre-contracts.txt
+✅ Found 18 contract URL(s) in file
+
+
+============================================================
+Processing contract 1 of 18
+URL: https://basescan.org/address/0x9df9982b320bbef6930289e325b08be52b0da8bb
+============================================================
+
+📍 Blockchain: Base Mainnet (Chain ID: 8453)
+📝 Address: 0x9df9982b320bbef6930289e325b08be52b0da8bb
+✅ Found 7 contract(s)
+   📄 Saved: /home/dok/web3/votre/ConfigHub/contracts/ConfigHub.sol
+   📄 Saved: /home/dok/web3/votre/ConfigHub/contracts/Ownable2Step.sol
+   📄 Saved: /home/dok/web3/votre/ConfigHub/contracts/EnumerableSet.sol
+   📄 Saved: /home/dok/web3/votre/ConfigHub/contracts/SafeCast.sol
+   📄 Saved: /home/dok/web3/votre/ConfigHub/contracts/IConfigHub.sol
+   📄 Saved: /home/dok/web3/votre/ConfigHub/contracts/Ownable.sol
+   📄 Saved: /home/dok/web3/votre/ConfigHub/contracts/Context.sol
+✅ Contract organized at: /home/dok/web3/votre/ConfigHub
+🔨 Compiling contract...
+❌ Compilation failed:
+   - Failed to compile /home/dok/web3/votre/ConfigHub/contracts/ConfigHub.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ConfigHub/contracts/Context.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ConfigHub/contracts/EnumerableSet.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ConfigHub/contracts/IConfigHub.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ConfigHub/contracts/Ownable.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ConfigHub/contracts/Ownable2Step.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ConfigHub/contracts/SafeCast.sol: Error: --include-path option requires a non-empty base path.
+
+
+============================================================
+Processing contract 2 of 18
+URL: https://basescan.org/address/0x7ef9ed1911bcdd8f342c1a1b5473a26e7810ac74
+============================================================
+
+📍 Blockchain: Base Mainnet (Chain ID: 8453)
+📝 Address: 0x7ef9ed1911bcdd8f342c1a1b5473a26e7810ac74
+✅ Found 18 contract(s)
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/ChainlinkOracle.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/ERC20.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/ERC721.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/BaseTakerOracle.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/IChainlinkFeedLike.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/IERC20.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/IERC20Metadata.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/Context.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/draft-IERC6093.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/IERC721.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/IERC721Receiver.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/IERC721Metadata.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/Strings.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/ERC165.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/ITakerOracle.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/IERC165.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/Math.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/SignedMath.sol
+✅ Contract organized at: /home/dok/web3/votre/ChainlinkOracle
+🔨 Compiling contract...
+❌ Compilation failed:
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/BaseTakerOracle.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/ChainlinkOracle.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/Context.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/ERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/ERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/ERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/IChainlinkFeedLike.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/IERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/IERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/IERC20Metadata.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/IERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/IERC721Metadata.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/IERC721Receiver.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/ITakerOracle.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/Math.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/SignedMath.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/Strings.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/draft-IERC6093.sol: Error: --include-path option requires a non-empty base path.
+
+
+============================================================
+Processing contract 3 of 18
+URL: https://basescan.org/address/0x3df6b4d330efe788f39cafae8633187187dcb1a6
+============================================================
+
+📍 Blockchain: Base Mainnet (Chain ID: 8453)
+📝 Address: 0x3df6b4d330efe788f39cafae8633187187dcb1a6
+✅ Found 18 contract(s)
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/ChainlinkOracle.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/ERC20.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/ERC721.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/BaseTakerOracle.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/IChainlinkFeedLike.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/IERC20.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/IERC20Metadata.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/Context.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/draft-IERC6093.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/IERC721.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/IERC721Receiver.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/IERC721Metadata.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/Strings.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/ERC165.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/ITakerOracle.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/IERC165.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/Math.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/SignedMath.sol
+✅ Contract organized at: /home/dok/web3/votre/ChainlinkOracle
+🔨 Compiling contract...
+❌ Compilation failed:
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/BaseTakerOracle.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/ChainlinkOracle.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/Context.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/ERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/ERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/ERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/IChainlinkFeedLike.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/IERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/IERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/IERC20Metadata.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/IERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/IERC721Metadata.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/IERC721Receiver.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/ITakerOracle.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/Math.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/SignedMath.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/Strings.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/draft-IERC6093.sol: Error: --include-path option requires a non-empty base path.
+
+
+============================================================
+Processing contract 4 of 18
+URL: https://basescan.org/address/0x46016e48162cff74d866bbe32852dc12732ecc2a
+============================================================
+
+📍 Blockchain: Base Mainnet (Chain ID: 8453)
+📝 Address: 0x46016e48162cff74d866bbe32852dc12732ecc2a
+✅ Found 18 contract(s)
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/ChainlinkOracle.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/ERC20.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/ERC721.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/BaseTakerOracle.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/IChainlinkFeedLike.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/IERC20.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/IERC20Metadata.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/Context.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/draft-IERC6093.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/IERC721.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/IERC721Receiver.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/IERC721Metadata.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/Strings.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/ERC165.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/ITakerOracle.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/IERC165.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/Math.sol
+   📄 Saved: /home/dok/web3/votre/ChainlinkOracle/contracts/SignedMath.sol
+✅ Contract organized at: /home/dok/web3/votre/ChainlinkOracle
+🔨 Compiling contract...
+❌ Compilation failed:
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/BaseTakerOracle.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/ChainlinkOracle.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/Context.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/ERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/ERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/ERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/IChainlinkFeedLike.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/IERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/IERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/IERC20Metadata.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/IERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/IERC721Metadata.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/IERC721Receiver.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/ITakerOracle.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/Math.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/SignedMath.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/Strings.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/ChainlinkOracle/contracts/draft-IERC6093.sol: Error: --include-path option requires a non-empty base path.
+
+
+============================================================
+Processing contract 5 of 18
+URL: https://basescan.org/address/0xf8b51d10307f4076d43ed8646dff0144adbfd5b9
+============================================================
+
+📍 Blockchain: Base Mainnet (Chain ID: 8453)
+📝 Address: 0xf8b51d10307f4076d43ed8646dff0144adbfd5b9
+✅ Found 18 contract(s)
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/CombinedOracle.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/ERC721.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/BaseTakerOracle.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/IERC721.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/IERC721Receiver.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/IERC721Metadata.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/Context.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/Strings.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/ERC165.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/draft-IERC6093.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/ERC20.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/IChainlinkFeedLike.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/ITakerOracle.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/IERC165.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/Math.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/SignedMath.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/IERC20.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/IERC20Metadata.sol
+✅ Contract organized at: /home/dok/web3/votre/CombinedOracle
+🔨 Compiling contract...
+❌ Compilation failed:
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/BaseTakerOracle.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/CombinedOracle.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/Context.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/ERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/ERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/ERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/IChainlinkFeedLike.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/IERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/IERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/IERC20Metadata.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/IERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/IERC721Metadata.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/IERC721Receiver.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/ITakerOracle.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/Math.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/SignedMath.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/Strings.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/draft-IERC6093.sol: Error: --include-path option requires a non-empty base path.
+
+
+============================================================
+Processing contract 6 of 18
+URL: https://basescan.org/address/0x674c357a26731874d3c1eaf2c00a1df4e0410121
+============================================================
+
+📍 Blockchain: Base Mainnet (Chain ID: 8453)
+📝 Address: 0x674c357a26731874d3c1eaf2c00a1df4e0410121
+✅ Found 29 contract(s)
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/CollarTakerNFT.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/SafeCast.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/ReentrancyGuard.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/CollarProviderNFT.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/ITakerOracle.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/ICollarTakerNFT.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/ICollarProviderNFT.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/SafeERC20.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/Math.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/BaseNFT.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/IERC20.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/ConfigHub.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/IERC20Permit.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/Address.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/ERC721.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/BaseManaged.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/Ownable2Step.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/EnumerableSet.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/IConfigHub.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/IERC721.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/IERC721Receiver.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/IERC721Metadata.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/Context.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/Strings.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/ERC165.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/draft-IERC6093.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/Ownable.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/IERC165.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/SignedMath.sol
+✅ Contract organized at: /home/dok/web3/votre/CollarTakerNFT
+🔨 Compiling contract...
+❌ Compilation failed:
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/Address.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/BaseManaged.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/BaseNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/CollarProviderNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/CollarTakerNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/ConfigHub.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/Context.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/ERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/ERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/EnumerableSet.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/ICollarProviderNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/ICollarTakerNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/IConfigHub.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/IERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/IERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/IERC20Permit.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/IERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/IERC721Metadata.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/IERC721Receiver.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/ITakerOracle.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/Math.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/Ownable.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/Ownable2Step.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/ReentrancyGuard.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/SafeCast.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/SafeERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/SignedMath.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/Strings.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/draft-IERC6093.sol: Error: --include-path option requires a non-empty base path.
+
+
+============================================================
+Processing contract 7 of 18
+URL: https://basescan.org/address/0xdbc703f1df19ec3f0a43461c84a8c31db3c07b13
+============================================================
+
+📍 Blockchain: Base Mainnet (Chain ID: 8453)
+📝 Address: 0xdbc703f1df19ec3f0a43461c84a8c31db3c07b13
+✅ Found 25 contract(s)
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/CollarProviderNFT.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/SafeERC20.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/Math.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/SafeCast.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/BaseNFT.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/ICollarProviderNFT.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/IERC20.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/IERC20Permit.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/Address.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/ERC721.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/BaseManaged.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/ConfigHub.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/IERC721.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/IERC721Receiver.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/IERC721Metadata.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/Context.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/Strings.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/ERC165.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/draft-IERC6093.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/Ownable2Step.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/EnumerableSet.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/IConfigHub.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/IERC165.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/SignedMath.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/Ownable.sol
+✅ Contract organized at: /home/dok/web3/votre/CollarProviderNFT
+🔨 Compiling contract...
+❌ Compilation failed:
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/Address.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/BaseManaged.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/BaseNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/CollarProviderNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/ConfigHub.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/Context.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/ERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/ERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/EnumerableSet.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/ICollarProviderNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/IConfigHub.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/IERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/IERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/IERC20Permit.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/IERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/IERC721Metadata.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/IERC721Receiver.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/Math.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/Ownable.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/Ownable2Step.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/SafeCast.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/SafeERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/SignedMath.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/Strings.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/draft-IERC6093.sol: Error: --include-path option requires a non-empty base path.
+
+
+============================================================
+Processing contract 8 of 18
+URL: https://basescan.org/address/0x149cee65f43913f21f2b72b4d45206fde957e5e2
+============================================================
+
+📍 Blockchain: Base Mainnet (Chain ID: 8453)
+📝 Address: 0x149cee65f43913f21f2b72b4d45206fde957e5e2
+✅ Found 36 contract(s)
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/LoansNFT.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/SafeERC20.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/Math.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/SafeCast.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/EnumerableSet.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/CollarTakerNFT.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/Rolls.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/EscrowSupplierNFT.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/ISwapper.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/ILoansNFT.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/IERC20.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/IERC20Permit.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/Address.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/ReentrancyGuard.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/CollarProviderNFT.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/ITakerOracle.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/ICollarTakerNFT.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/ICollarProviderNFT.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/SignedMath.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/IRolls.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/BaseNFT.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/IEscrowSupplierNFT.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/ConfigHub.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/ERC721.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/BaseManaged.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/Ownable2Step.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/IConfigHub.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/IERC721.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/IERC721Receiver.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/IERC721Metadata.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/Context.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/Strings.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/ERC165.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/draft-IERC6093.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/Ownable.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/IERC165.sol
+✅ Contract organized at: /home/dok/web3/votre/LoansNFT
+🔨 Compiling contract...
+❌ Compilation failed:
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/Address.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/BaseManaged.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/BaseNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/CollarProviderNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/CollarTakerNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/ConfigHub.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/Context.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/ERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/ERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/EnumerableSet.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/EscrowSupplierNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/ICollarProviderNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/ICollarTakerNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/IConfigHub.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/IERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/IERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/IERC20Permit.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/IERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/IERC721Metadata.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/IERC721Receiver.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/IEscrowSupplierNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/ILoansNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/IRolls.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/ISwapper.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/ITakerOracle.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/LoansNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/Math.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/Ownable.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/Ownable2Step.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/ReentrancyGuard.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/Rolls.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/SafeCast.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/SafeERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/SignedMath.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/Strings.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/draft-IERC6093.sol: Error: --include-path option requires a non-empty base path.
+
+
+============================================================
+Processing contract 9 of 18
+URL: https://basescan.org/address/0x5d189602fe891f56f00fa363be1401291b4eb4ce
+============================================================
+
+📍 Blockchain: Base Mainnet (Chain ID: 8453)
+📝 Address: 0x5d189602fe891f56f00fa363be1401291b4eb4ce
+✅ Found 31 contract(s)
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/Rolls.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/SafeERC20.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/SafeCast.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/SignedMath.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/CollarTakerNFT.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/CollarProviderNFT.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/IRolls.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/IERC20.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/IERC20Permit.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/Address.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/ReentrancyGuard.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/ITakerOracle.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/ICollarTakerNFT.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/ICollarProviderNFT.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/Math.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/BaseNFT.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/ConfigHub.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/ERC721.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/BaseManaged.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/Ownable2Step.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/EnumerableSet.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/IConfigHub.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/IERC721.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/IERC721Receiver.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/IERC721Metadata.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/Context.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/Strings.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/ERC165.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/draft-IERC6093.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/Ownable.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/IERC165.sol
+✅ Contract organized at: /home/dok/web3/votre/Rolls
+🔨 Compiling contract...
+❌ Compilation failed:
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/Address.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/BaseManaged.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/BaseNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/CollarProviderNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/CollarTakerNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/ConfigHub.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/Context.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/ERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/ERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/EnumerableSet.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/ICollarProviderNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/ICollarTakerNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/IConfigHub.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/IERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/IERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/IERC20Permit.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/IERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/IERC721Metadata.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/IERC721Receiver.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/IRolls.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/ITakerOracle.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/Math.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/Ownable.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/Ownable2Step.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/ReentrancyGuard.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/Rolls.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/SafeCast.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/SafeERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/SignedMath.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/Strings.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/draft-IERC6093.sol: Error: --include-path option requires a non-empty base path.
+
+
+============================================================
+Processing contract 10 of 18
+URL: https://basescan.org/address/0x982214c1debabb12ba81a4cce55412d0c50bad34
+============================================================
+
+📍 Blockchain: Base Mainnet (Chain ID: 8453)
+📝 Address: 0x982214c1debabb12ba81a4cce55412d0c50bad34
+✅ Found 9 contract(s)
+   📄 Saved: /home/dok/web3/votre/SwapperUniV3/contracts/SwapperUniV3.sol
+   📄 Saved: /home/dok/web3/votre/SwapperUniV3/contracts/SafeERC20.sol
+   📄 Saved: /home/dok/web3/votre/SwapperUniV3/contracts/IV3SwapRouter.sol
+   📄 Saved: /home/dok/web3/votre/SwapperUniV3/contracts/IPeripheryImmutableState.sol
+   📄 Saved: /home/dok/web3/votre/SwapperUniV3/contracts/ISwapper.sol
+   📄 Saved: /home/dok/web3/votre/SwapperUniV3/contracts/IERC20.sol
+   📄 Saved: /home/dok/web3/votre/SwapperUniV3/contracts/IERC20Permit.sol
+   📄 Saved: /home/dok/web3/votre/SwapperUniV3/contracts/Address.sol
+   📄 Saved: /home/dok/web3/votre/SwapperUniV3/contracts/IUniswapV3SwapCallback.sol
+
+📦 Fetching 1 dependencies...
+   📥 Installing 1 npm package(s)...
+   ✅ Dependencies installed
+   📦 Created package.json
+✅ Contract organized at: /home/dok/web3/votre/SwapperUniV3
+🔨 Compiling contract...
+❌ Compilation failed:
+   - Failed to compile /home/dok/web3/votre/SwapperUniV3/contracts/Address.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/SwapperUniV3/contracts/IERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/SwapperUniV3/contracts/IERC20Permit.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/SwapperUniV3/contracts/IPeripheryImmutableState.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/SwapperUniV3/contracts/ISwapper.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/SwapperUniV3/contracts/IUniswapV3SwapCallback.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/SwapperUniV3/contracts/IV3SwapRouter.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/SwapperUniV3/contracts/SafeERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/SwapperUniV3/contracts/SwapperUniV3.sol: Error: --include-path option requires a non-empty base path.
+
+
+============================================================
+Processing contract 11 of 18
+URL: https://basescan.org/address/0xf2c42a0707927d6582072aeab7acb8a700455676
+============================================================
+
+📍 Blockchain: Base Mainnet (Chain ID: 8453)
+📝 Address: 0xf2c42a0707927d6582072aeab7acb8a700455676
+✅ Found 25 contract(s)
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/EscrowSupplierNFT.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/SafeERC20.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/Math.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/SafeCast.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/BaseNFT.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/IEscrowSupplierNFT.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC20.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC20Permit.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/Address.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/ERC721.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/BaseManaged.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/ConfigHub.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC721.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC721Receiver.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC721Metadata.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/Context.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/Strings.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/ERC165.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/draft-IERC6093.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/Ownable2Step.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/EnumerableSet.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/IConfigHub.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC165.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/SignedMath.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/Ownable.sol
+✅ Contract organized at: /home/dok/web3/votre/EscrowSupplierNFT
+🔨 Compiling contract...
+❌ Compilation failed:
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/Address.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/BaseManaged.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/BaseNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/ConfigHub.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/Context.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/ERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/ERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/EnumerableSet.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/EscrowSupplierNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/IConfigHub.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC20Permit.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC721Metadata.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC721Receiver.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/IEscrowSupplierNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/Math.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/Ownable.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/Ownable2Step.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/SafeCast.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/SafeERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/SignedMath.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/Strings.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/draft-IERC6093.sol: Error: --include-path option requires a non-empty base path.
+
+
+============================================================
+Processing contract 12 of 18
+URL: https://basescan.org/address/0xf286396153348974df4e7166619823e0230ff1ea
+============================================================
+
+📍 Blockchain: Base Mainnet (Chain ID: 8453)
+📝 Address: 0xf286396153348974df4e7166619823e0230ff1ea
+✅ Found 18 contract(s)
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/CombinedOracle.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/ERC721.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/BaseTakerOracle.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/IERC721.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/IERC721Receiver.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/IERC721Metadata.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/Context.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/Strings.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/ERC165.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/draft-IERC6093.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/ERC20.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/IChainlinkFeedLike.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/ITakerOracle.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/IERC165.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/Math.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/SignedMath.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/IERC20.sol
+   📄 Saved: /home/dok/web3/votre/CombinedOracle/contracts/IERC20Metadata.sol
+✅ Contract organized at: /home/dok/web3/votre/CombinedOracle
+🔨 Compiling contract...
+❌ Compilation failed:
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/BaseTakerOracle.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/CombinedOracle.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/Context.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/ERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/ERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/ERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/IChainlinkFeedLike.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/IERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/IERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/IERC20Metadata.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/IERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/IERC721Metadata.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/IERC721Receiver.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/ITakerOracle.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/Math.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/SignedMath.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/Strings.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CombinedOracle/contracts/draft-IERC6093.sol: Error: --include-path option requires a non-empty base path.
+
+
+============================================================
+Processing contract 13 of 18
+URL: https://basescan.org/address/0x3ec73f92afe1f1fa862fa2d877e730221df8065e
+============================================================
+
+📍 Blockchain: Base Mainnet (Chain ID: 8453)
+📝 Address: 0x3ec73f92afe1f1fa862fa2d877e730221df8065e
+✅ Found 29 contract(s)
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/CollarTakerNFT.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/SafeCast.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/ReentrancyGuard.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/CollarProviderNFT.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/ITakerOracle.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/ICollarTakerNFT.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/ICollarProviderNFT.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/SafeERC20.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/Math.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/BaseNFT.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/IERC20.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/ConfigHub.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/IERC20Permit.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/Address.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/ERC721.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/BaseManaged.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/Ownable2Step.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/EnumerableSet.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/IConfigHub.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/IERC721.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/IERC721Receiver.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/IERC721Metadata.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/Context.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/Strings.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/ERC165.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/draft-IERC6093.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/Ownable.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/IERC165.sol
+   📄 Saved: /home/dok/web3/votre/CollarTakerNFT/contracts/SignedMath.sol
+✅ Contract organized at: /home/dok/web3/votre/CollarTakerNFT
+🔨 Compiling contract...
+❌ Compilation failed:
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/Address.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/BaseManaged.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/BaseNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/CollarProviderNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/CollarTakerNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/ConfigHub.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/Context.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/ERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/ERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/EnumerableSet.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/ICollarProviderNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/ICollarTakerNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/IConfigHub.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/IERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/IERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/IERC20Permit.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/IERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/IERC721Metadata.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/IERC721Receiver.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/ITakerOracle.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/Math.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/Ownable.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/Ownable2Step.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/ReentrancyGuard.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/SafeCast.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/SafeERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/SignedMath.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/Strings.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarTakerNFT/contracts/draft-IERC6093.sol: Error: --include-path option requires a non-empty base path.
+
+
+============================================================
+Processing contract 14 of 18
+URL: https://basescan.org/address/0xb560c3a66e0af8b08a4e5a290f8ea651bf9dda4b
+============================================================
+
+📍 Blockchain: Base Mainnet (Chain ID: 8453)
+📝 Address: 0xb560c3a66e0af8b08a4e5a290f8ea651bf9dda4b
+✅ Found 25 contract(s)
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/CollarProviderNFT.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/SafeERC20.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/Math.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/SafeCast.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/BaseNFT.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/ICollarProviderNFT.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/IERC20.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/IERC20Permit.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/Address.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/ERC721.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/BaseManaged.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/ConfigHub.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/IERC721.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/IERC721Receiver.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/IERC721Metadata.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/Context.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/Strings.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/ERC165.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/draft-IERC6093.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/Ownable2Step.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/EnumerableSet.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/IConfigHub.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/IERC165.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/SignedMath.sol
+   📄 Saved: /home/dok/web3/votre/CollarProviderNFT/contracts/Ownable.sol
+✅ Contract organized at: /home/dok/web3/votre/CollarProviderNFT
+🔨 Compiling contract...
+❌ Compilation failed:
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/Address.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/BaseManaged.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/BaseNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/CollarProviderNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/ConfigHub.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/Context.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/ERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/ERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/EnumerableSet.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/ICollarProviderNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/IConfigHub.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/IERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/IERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/IERC20Permit.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/IERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/IERC721Metadata.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/IERC721Receiver.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/Math.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/Ownable.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/Ownable2Step.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/SafeCast.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/SafeERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/SignedMath.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/Strings.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/CollarProviderNFT/contracts/draft-IERC6093.sol: Error: --include-path option requires a non-empty base path.
+
+
+============================================================
+Processing contract 15 of 18
+URL: https://basescan.org/address/0x67828bc77a84d12fbc8f0174797f2aa9f2766ce8
+============================================================
+
+📍 Blockchain: Base Mainnet (Chain ID: 8453)
+📝 Address: 0x67828bc77a84d12fbc8f0174797f2aa9f2766ce8
+✅ Found 36 contract(s)
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/LoansNFT.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/SafeERC20.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/Math.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/SafeCast.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/EnumerableSet.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/CollarTakerNFT.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/Rolls.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/EscrowSupplierNFT.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/ISwapper.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/ILoansNFT.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/IERC20.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/IERC20Permit.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/Address.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/ReentrancyGuard.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/CollarProviderNFT.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/ITakerOracle.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/ICollarTakerNFT.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/ICollarProviderNFT.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/SignedMath.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/IRolls.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/BaseNFT.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/IEscrowSupplierNFT.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/ConfigHub.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/ERC721.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/BaseManaged.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/Ownable2Step.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/IConfigHub.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/IERC721.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/IERC721Receiver.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/IERC721Metadata.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/Context.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/Strings.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/ERC165.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/draft-IERC6093.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/Ownable.sol
+   📄 Saved: /home/dok/web3/votre/LoansNFT/contracts/IERC165.sol
+✅ Contract organized at: /home/dok/web3/votre/LoansNFT
+🔨 Compiling contract...
+❌ Compilation failed:
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/Address.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/BaseManaged.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/BaseNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/CollarProviderNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/CollarTakerNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/ConfigHub.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/Context.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/ERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/ERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/EnumerableSet.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/EscrowSupplierNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/ICollarProviderNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/ICollarTakerNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/IConfigHub.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/IERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/IERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/IERC20Permit.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/IERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/IERC721Metadata.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/IERC721Receiver.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/IEscrowSupplierNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/ILoansNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/IRolls.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/ISwapper.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/ITakerOracle.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/LoansNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/Math.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/Ownable.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/Ownable2Step.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/ReentrancyGuard.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/Rolls.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/SafeCast.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/SafeERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/SignedMath.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/Strings.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/LoansNFT/contracts/draft-IERC6093.sol: Error: --include-path option requires a non-empty base path.
+
+
+============================================================
+Processing contract 16 of 18
+URL: https://basescan.org/address/0x9c7b346f85993f55c6fed828cbcb93882b87060e
+============================================================
+
+📍 Blockchain: Base Mainnet (Chain ID: 8453)
+📝 Address: 0x9c7b346f85993f55c6fed828cbcb93882b87060e
+✅ Found 31 contract(s)
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/Rolls.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/SafeERC20.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/SafeCast.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/SignedMath.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/CollarTakerNFT.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/CollarProviderNFT.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/IRolls.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/IERC20.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/IERC20Permit.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/Address.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/ReentrancyGuard.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/ITakerOracle.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/ICollarTakerNFT.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/ICollarProviderNFT.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/Math.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/BaseNFT.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/ConfigHub.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/ERC721.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/BaseManaged.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/Ownable2Step.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/EnumerableSet.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/IConfigHub.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/IERC721.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/IERC721Receiver.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/IERC721Metadata.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/Context.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/Strings.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/ERC165.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/draft-IERC6093.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/Ownable.sol
+   📄 Saved: /home/dok/web3/votre/Rolls/contracts/IERC165.sol
+✅ Contract organized at: /home/dok/web3/votre/Rolls
+🔨 Compiling contract...
+❌ Compilation failed:
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/Address.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/BaseManaged.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/BaseNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/CollarProviderNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/CollarTakerNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/ConfigHub.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/Context.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/ERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/ERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/EnumerableSet.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/ICollarProviderNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/ICollarTakerNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/IConfigHub.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/IERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/IERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/IERC20Permit.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/IERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/IERC721Metadata.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/IERC721Receiver.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/IRolls.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/ITakerOracle.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/Math.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/Ownable.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/Ownable2Step.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/ReentrancyGuard.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/Rolls.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/SafeCast.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/SafeERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/SignedMath.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/Strings.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/Rolls/contracts/draft-IERC6093.sol: Error: --include-path option requires a non-empty base path.
+
+
+============================================================
+Processing contract 17 of 18
+URL: https://basescan.org/address/0x8886f99a7f38c4c3d1dbe48dac62b3f2e33ec82f
+============================================================
+
+📍 Blockchain: Base Mainnet (Chain ID: 8453)
+📝 Address: 0x8886f99a7f38c4c3d1dbe48dac62b3f2e33ec82f
+✅ Found 9 contract(s)
+   📄 Saved: /home/dok/web3/votre/SwapperUniV3/contracts/SwapperUniV3.sol
+   📄 Saved: /home/dok/web3/votre/SwapperUniV3/contracts/SafeERC20.sol
+   📄 Saved: /home/dok/web3/votre/SwapperUniV3/contracts/IV3SwapRouter.sol
+   📄 Saved: /home/dok/web3/votre/SwapperUniV3/contracts/IPeripheryImmutableState.sol
+   📄 Saved: /home/dok/web3/votre/SwapperUniV3/contracts/ISwapper.sol
+   📄 Saved: /home/dok/web3/votre/SwapperUniV3/contracts/IERC20.sol
+   📄 Saved: /home/dok/web3/votre/SwapperUniV3/contracts/IERC20Permit.sol
+   📄 Saved: /home/dok/web3/votre/SwapperUniV3/contracts/Address.sol
+   📄 Saved: /home/dok/web3/votre/SwapperUniV3/contracts/IUniswapV3SwapCallback.sol
+
+📦 Fetching 1 dependencies...
+   📥 Installing 1 npm package(s)...
+   ✅ Dependencies installed
+   📦 Created package.json
+✅ Contract organized at: /home/dok/web3/votre/SwapperUniV3
+🔨 Compiling contract...
+❌ Compilation failed:
+   - Failed to compile /home/dok/web3/votre/SwapperUniV3/contracts/Address.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/SwapperUniV3/contracts/IERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/SwapperUniV3/contracts/IERC20Permit.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/SwapperUniV3/contracts/IPeripheryImmutableState.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/SwapperUniV3/contracts/ISwapper.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/SwapperUniV3/contracts/IUniswapV3SwapCallback.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/SwapperUniV3/contracts/IV3SwapRouter.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/SwapperUniV3/contracts/SafeERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/SwapperUniV3/contracts/SwapperUniV3.sol: Error: --include-path option requires a non-empty base path.
+
+
+============================================================
+Processing contract 18 of 18
+URL: https://basescan.org/address/0x87c127d4413e67d38c25b543cf8fc2c4a5f2fbc3
+============================================================
+
+📍 Blockchain: Base Mainnet (Chain ID: 8453)
+📝 Address: 0x87c127d4413e67d38c25b543cf8fc2c4a5f2fbc3
+✅ Found 25 contract(s)
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/EscrowSupplierNFT.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/SafeERC20.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/Math.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/SafeCast.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/BaseNFT.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/IEscrowSupplierNFT.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC20.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC20Permit.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/Address.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/ERC721.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/BaseManaged.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/ConfigHub.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC721.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC721Receiver.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC721Metadata.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/Context.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/Strings.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/ERC165.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/draft-IERC6093.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/Ownable2Step.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/EnumerableSet.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/IConfigHub.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC165.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/SignedMath.sol
+   📄 Saved: /home/dok/web3/votre/EscrowSupplierNFT/contracts/Ownable.sol
+✅ Contract organized at: /home/dok/web3/votre/EscrowSupplierNFT
+🔨 Compiling contract...
+❌ Compilation failed:
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/Address.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/BaseManaged.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/BaseNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/ConfigHub.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/Context.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/ERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/ERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/EnumerableSet.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/EscrowSupplierNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/IConfigHub.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC165.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC20Permit.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC721.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC721Metadata.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/IERC721Receiver.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/IEscrowSupplierNFT.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/Math.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/Ownable.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/Ownable2Step.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/SafeCast.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/SafeERC20.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/SignedMath.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/Strings.sol: Error: --include-path option requires a non-empty base path.
+
+   - Failed to compile /home/dok/web3/votre/EscrowSupplierNFT/contracts/draft-IERC6093.sol: Error: --include-path option requires a non-empty base path.
+
+
+============================================================
+📊 Summary
+============================================================
+✅ Successful: 0/18
+❌ Failed: 18/18
+
+Failed contracts:
+  - https://basescan.org/address/0x9df9982b320bbef6930289e325b08be52b0da8bb
+    Error: Compilation failed
+  - https://basescan.org/address/0x7ef9ed1911bcdd8f342c1a1b5473a26e7810ac74
+    Error: Compilation failed
+  - https://basescan.org/address/0x3df6b4d330efe788f39cafae8633187187dcb1a6
+    Error: Compilation failed
+  - https://basescan.org/address/0x46016e48162cff74d866bbe32852dc12732ecc2a
+    Error: Compilation failed
+  - https://basescan.org/address/0xf8b51d10307f4076d43ed8646dff0144adbfd5b9
+    Error: Compilation failed
+  - https://basescan.org/address/0x674c357a26731874d3c1eaf2c00a1df4e0410121
+    Error: Compilation failed
+  - https://basescan.org/address/0xdbc703f1df19ec3f0a43461c84a8c31db3c07b13
+    Error: Compilation failed
+  - https://basescan.org/address/0x149cee65f43913f21f2b72b4d45206fde957e5e2
+    Error: Compilation failed
+  - https://basescan.org/address/0x5d189602fe891f56f00fa363be1401291b4eb4ce
+    Error: Compilation failed
+  - https://basescan.org/address/0x982214c1debabb12ba81a4cce55412d0c50bad34
+    Error: Compilation failed
+  - https://basescan.org/address/0xf2c42a0707927d6582072aeab7acb8a700455676
+    Error: Compilation failed
+  - https://basescan.org/address/0xf286396153348974df4e7166619823e0230ff1ea
+    Error: Compilation failed
+  - https://basescan.org/address/0x3ec73f92afe1f1fa862fa2d877e730221df8065e
+    Error: Compilation failed
+  - https://basescan.org/address/0xb560c3a66e0af8b08a4e5a290f8ea651bf9dda4b
+    Error: Compilation failed
+  - https://basescan.org/address/0x67828bc77a84d12fbc8f0174797f2aa9f2766ce8
+    Error: Compilation failed
+  - https://basescan.org/address/0x9c7b346f85993f55c6fed828cbcb93882b87060e
+    Error: Compilation failed
+  - https://basescan.org/address/0x8886f99a7f38c4c3d1dbe48dac62b3f2e33ec82f
+    Error: Compilation failed
+  - https://basescan.org/address/0x87c127d4413e67d38c25b543cf8fc2c4a5f2fbc3
+    Error: Compilation failed
+
+✨ Done!
+░▒▓     ~/web3/votre ▓▒░·······················································································································░▒▓ took 31s    at 08:31:50 PM   ▓▒░─╮
+❯

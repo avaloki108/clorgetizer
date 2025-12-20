@@ -1,5 +1,5 @@
 {
   "name": "Solidity Contract Toolchain Simulator",
-  "description": "A web-based simulator of a command-line tool that fetches, saves, and compiles a blockchain contract's source code, with analysis provided by the Gemini API.",
+  "description": "A web-based simulator of a command-line tool that fetches, saves, and compiles a blockchain contract's source code, with analysis provided by a built-in offline heuristics engine.",
   "requestFramePermissions": []
 }

@@ -1,9 +1,9 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { analyzeContract } from './services/geminiService';
+import { analyzeContract } from './services/analysisService';
 import { MOCK_CONTRACT_SOURCE, MOCK_DEPENDENCIES, BLOCKCHAINS } from './constants';
 import { PlayIcon, RefreshIcon, CopyIcon, CheckIcon } from './components/icons';
 
-type OutputLineType = 'command' | 'info' | 'code' | 'success' | 'error' | 'gemini';
+type OutputLineType = 'command' | 'info' | 'code' | 'success' | 'error' | 'analysis';
 
 interface OutputLine {
   id: number;
@@ -76,9 +76,9 @@ const App: React.FC = () => {
       await addLine('success', 'Compilation successful. No warnings.');
       await addLine('success', `\nProject saved locally at ${projectPath}. Ready for audit.`);
       
-      await addLine('gemini', '\nAnalyzing contract with Gemini...');
+      await addLine('analysis', '\nRunning offline contract analysis...');
       const analysis = await analyzeContract(MOCK_CONTRACT_SOURCE);
-      await addLine('gemini', `Gemini Analysis: ${analysis}`);
+      await addLine('analysis', analysis);
       
       setStatus('done');
     } catch (e) {
@@ -110,7 +110,7 @@ const App: React.FC = () => {
         return <p className="text-green-400 whitespace-pre-wrap">{line.text}</p>;
       case 'error':
         return <p className="text-red-500">{line.text}</p>;
-      case 'gemini':
+      case 'analysis':
          return <p className="text-purple-400 whitespace-pre-wrap">{line.text}</p>;
       case 'code':
         return (

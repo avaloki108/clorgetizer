@@ -33,10 +33,16 @@ export const MOCK_DEPENDENCIES = [
     { path: '@openzeppelin/contracts/access/Ownable.sol' }
 ];
 
-export const BLOCKCHAINS = [
+export interface Blockchain {
+  name: string;
+  url: string;
+}
+
+export const BLOCKCHAINS: Blockchain[] = [
     { name: 'Base', url: 'basescan.org' },
     { name: 'Ethereum', url: 'etherscan.io' },
     { name: 'Polygon', url: 'polygonscan.com' },
+    { name: 'HyperEVM', url: 'hyperevmscan.io' },
     { name: 'Arbitrum', url: 'arbiscan.io' },
     { name: 'Optimism', url: 'optimistic.etherscan.io' },
     { name: 'Avalanche', url: 'snowtrace.io' },
