@@ -6,6 +6,7 @@ import path from 'path';
 import dotenv from 'dotenv';
 import { fileURLToPath } from 'url';
 import { parseContractUrl } from './utils/urlParser.js';
+import { BLOCKCHAINS, Blockchain } from './constants.js';
 import { fetchContractSource } from './services/explorerService.js';
 import { organizeContract } from './services/organizerService.js';
 import { compileContract } from './services/compilerService.js';
@@ -16,7 +17,15 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const repoRoot = path.resolve(__dirname, '..');
 
-dotenv.config({ path: path.join(repoRoot, '.env.local') });
+// Prioritize the tool's own .env.local / .env files
+const envLocalPath = path.join(repoRoot, '.env.local');
+if (fs.existsSync(envLocalPath)) {
+  const result = dotenv.config({ path: envLocalPath });
+  if (!result.error) {
+    // console.log(`🔧 Loaded environment from ${envLocalPath}`);
+  }
+}
+
 dotenv.config({ path: path.join(repoRoot, '.env') });
 dotenv.config({ path: path.resolve(process.cwd(), '.env.local') });
 dotenv.config({ path: path.resolve(process.cwd(), '.env') });
@@ -79,14 +88,29 @@ async function processContract(
 
 /**
  * Extracts URLs from a file (one per line, ignores non-URL lines)
+ * If defaultChain is provided, treats bare addresses as contracts on that chain
  */
-function extractUrlsFromFile(filePath: string): string[] {
+function extractUrlsFromFile(filePath: string, defaultChain?: Blockchain): string[] {
   const content = fs.readFileSync(filePath, 'utf-8');
   const lines = content.split('\n').map(line => line.trim()).filter(line => line.length > 0);
   
-  // Match URLs that look like blockchain explorer contract addresses
+  const urls: string[] = [];
   const urlRegex = /https?:\/\/[^\s]+\/address\/0x[a-fA-F0-9]{40}/i;
-  const urls = lines.filter(line => urlRegex.test(line));
+  const addressRegex = /^0x[a-fA-F0-9]{40}$/i;
+
+  for (const line of lines) {
+    // Check for full URL first
+    const urlMatch = line.match(urlRegex);
+    if (urlMatch) {
+      urls.push(urlMatch[0]);
+      continue;
+    }
+
+    // If we have a default chain, check for bare address
+    if (defaultChain && addressRegex.test(line)) {
+      urls.push(`https://${defaultChain.url}/address/${line}`);
+    }
+  }
   
   return urls;
 }
@@ -99,11 +123,28 @@ program
   .option('-o, --output <dir>', 'Output directory', './contracts')
   .option('-c, --compile', 'Compile the contract after fetching', false)
   .option('--no-deps', 'Skip fetching dependencies')
+  .option('--chain <name>', 'Default blockchain for address-only inputs (e.g. "ethereum", "base", "bsc")')
   .action(async (urlOrFile: string, options) => {
     try {
       const outputDir = path.resolve(options.output);
       const fetchDependencies = !options.noDeps;
       
+      // Resolve default chain if provided
+      let defaultChain: Blockchain | undefined;
+      if (options.chain) {
+        const search = options.chain.toLowerCase();
+        defaultChain = BLOCKCHAINS.find(b => 
+          b.name.toLowerCase().includes(search) || 
+          b.url.toLowerCase().includes(search) ||
+          b.chainId.toString() === search
+        );
+        
+        if (!defaultChain) {
+          throw new Error(`Blockchain "${options.chain}" not found.`);
+        }
+        console.log(`🔗 Using default chain: ${defaultChain.name} (${defaultChain.url})`);
+      }
+
       // Check if input is a file or a URL
       const isFile = fs.existsSync(urlOrFile) && fs.statSync(urlOrFile).isFile();
       
@@ -111,10 +152,10 @@ program
       
       if (isFile) {
         console.log(`📄 Reading URLs from file: ${urlOrFile}`);
-        urls = extractUrlsFromFile(urlOrFile);
+        urls = extractUrlsFromFile(urlOrFile, defaultChain);
         
         if (urls.length === 0) {
-          throw new Error('No valid contract URLs found in the file.');
+          throw new Error('No valid contract URLs (or addresses with --chain) found in the file.');
         }
         
         console.log(`✅ Found ${urls.length} contract URL(s) in file\n`);
