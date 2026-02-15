@@ -11,8 +11,26 @@ export interface CompilationResult {
 /**
  * Detects the required Solidity version from pragma statements
  */
-async function detectSolidityVersion(contractFiles: string[]): Promise<string | null> {
+type DetectedSolidityVersion = { version: string; isExact: boolean };
+
+async function detectSolidityVersion(
+  contractFiles: string[]
+): Promise<DetectedSolidityVersion | null> {
   const versionRegex = /pragma\s+solidity\s+([^;]+);/i;
+
+  const exactVersions: string[] = [];
+  const rangeVersions: string[] = [];
+
+  function compareVersions(a: string, b: string): number {
+    const pa = a.split('.').map(n => parseInt(n, 10));
+    const pb = b.split('.').map(n => parseInt(n, 10));
+    for (let i = 0; i < 3; i++) {
+      const da = pa[i] ?? 0;
+      const db = pb[i] ?? 0;
+      if (da !== db) return da - db;
+    }
+    return 0;
+  }
   
   for (const file of contractFiles) {
     try {
@@ -21,17 +39,33 @@ async function detectSolidityVersion(contractFiles: string[]): Promise<string | 
       if (match) {
         // Extract version (e.g., "0.8.22", "^0.8.0", ">=0.8.0 <0.9.0")
         const versionSpec = match[1].trim();
-        // Try to extract a specific version number
-        const specificVersion = versionSpec.match(/(\d+\.\d+\.\d+)/);
-        if (specificVersion) {
-          return specificVersion[1];
+        const exact = versionSpec.match(/^(\d+\.\d+\.\d+)$/);
+        if (exact) {
+          exactVersions.push(exact[1]);
+          continue;
+        }
+
+        const any = versionSpec.match(/(\d+\.\d+\.\d+)/);
+        if (any) {
+          rangeVersions.push(any[1]);
+          continue;
         }
       }
     } catch {
       // Continue to next file
     }
   }
-  
+
+  if (exactVersions.length > 0) {
+    const best = exactVersions.sort(compareVersions).at(-1);
+    if (best) return { version: best, isExact: true };
+  }
+
+  if (rangeVersions.length > 0) {
+    const best = rangeVersions.sort(compareVersions).at(-1);
+    if (best) return { version: best, isExact: false };
+  }
+
   return null;
 }
 
@@ -63,9 +97,11 @@ export async function compileContract(projectPath: string): Promise<CompilationR
   }
 
   // Detect required Solidity version
-  const requiredVersion = await detectSolidityVersion(contractFiles);
-  if (requiredVersion) {
-    console.log(`   📌 Detected Solidity version requirement: ${requiredVersion}`);
+  const required = await detectSolidityVersion(contractFiles);
+  if (required) {
+    console.log(
+      `   📌 Detected Solidity pragma: ${required.isExact ? '' : '(range) '}${required.version}`
+    );
   }
 
   // Check if solc-select is available and use it to switch versions
@@ -75,7 +111,7 @@ export async function compileContract(projectPath: string): Promise<CompilationR
     // Check if solc-select is available
     execSync('solc-select --version', { stdio: 'pipe' });
     
-    if (requiredVersion) {
+    if (required) {
       // Check if the required version is installed
       try {
         const versionsOutput = execSync('solc-select versions', { encoding: 'utf-8', stdio: 'pipe' });
@@ -84,13 +120,15 @@ export async function compileContract(projectPath: string): Promise<CompilationR
           .filter(line => line.match(/^\d+\.\d+\.\d+/))
           .map(line => line.split(' ')[0]);
         
-        if (availableVersions.includes(requiredVersion)) {
+        if (availableVersions.includes(required.version)) {
           // Switch to the required version
-          execSync(`solc-select use ${requiredVersion}`, { stdio: 'pipe' });
-          console.log(`   🔄 Switched to Solidity ${requiredVersion}`);
+          execSync(`solc-select use ${required.version}`, { stdio: 'pipe' });
+          console.log(`   🔄 Switched to Solidity ${required.version}`);
         } else {
-          console.log(`   ⚠️  Required version ${requiredVersion} not installed. Available: ${availableVersions.join(', ')}`);
-          console.log(`   💡 Install with: solc-select install ${requiredVersion}`);
+          console.log(
+            `   ⚠️  Required version ${required.version} not installed. Available: ${availableVersions.join(', ')}`
+          );
+          console.log(`   💡 Install with: solc-select install ${required.version}`);
         }
       } catch {
         // solc-select versions command failed, continue with default
@@ -102,8 +140,13 @@ export async function compileContract(projectPath: string): Promise<CompilationR
   } catch {
     // solc-select not available or solc not in PATH, try npx
     try {
-      execSync('npx --yes solc --version', { stdio: 'pipe' });
-      solcCommand = 'npx --yes solc';
+      if (required?.isExact) {
+        execSync(`npx --yes solc@${required.version} --version`, { stdio: 'pipe' });
+        solcCommand = `npx --yes solc@${required.version}`;
+      } else {
+        execSync('npx --yes solc --version', { stdio: 'pipe' });
+        solcCommand = 'npx --yes solc';
+      }
     } catch {
       return {
         success: false,
@@ -154,15 +197,16 @@ export async function compileContract(projectPath: string): Promise<CompilationR
       const contractFileToUse = contractFileRel || path.basename(contractFile);
       
       // Build command with base-path (required) and include-paths (optional)
-      let command = `--base-path "${basePath}"`;
+      const escapedBasePath = basePath.replace(/"/g, '\\"');
+      let command = `--base-path "${escapedBasePath}"`;
       
       // Add include paths if we have any
       if (includePaths.length > 0) {
         const includeArgs = includePaths
           .filter(p => p && p.trim() !== '')
           .map(p => {
-            const quotedPath = p.includes(' ') ? `"${p}"` : p;
-            return `--include-path ${quotedPath}`;
+            const escaped = p.replace(/"/g, '\\"');
+            return `--include-path="${escaped}"`;
           })
           .join(' ');
         command += ` ${includeArgs}`;
@@ -222,4 +266,3 @@ async function findSolFiles(dir: string): Promise<string[]> {
   
   return files;
 }
-
