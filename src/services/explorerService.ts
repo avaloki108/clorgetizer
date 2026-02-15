@@ -225,7 +225,7 @@ export async function fetchContractSource(
  */
 function extractDependencies(sourceCode: string): string[] {
   const dependencies: string[] = [];
-  const importRegex = /import\s+["']([^"']+)["']/g;
+  const importRegex = /import\s+(?:[^"']*?\s+from\s+)?["']([^"']+)["']/g;
   
   let match;
   while ((match = importRegex.exec(sourceCode)) !== null) {
@@ -241,4 +241,3 @@ function extractDependencies(sourceCode: string): string[] {
   
   return dependencies;
 }
-
